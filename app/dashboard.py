@@ -130,9 +130,9 @@ if mode == "📷 Image":
 
         col1, col2 = st.columns(2)
         with col1:
-            st.image(frame, caption="Original", use_column_width=True)
+            st.image(frame, caption="Original", use_container_width=True)
         with col2:
-            st.image(output_rgb, caption="Processed", use_column_width=True)
+            st.image(output_rgb, caption="Processed", use_container_width=True)
 
         st.markdown("---")
         m1, m2, m3, m4 = st.columns(4)
@@ -200,7 +200,7 @@ elif mode == "🎬 Video":
             density_history.append(density)
 
             output_rgb = cv2.cvtColor(output, cv2.COLOR_BGR2RGB)
-            stframe.image(output_rgb, use_column_width=True)
+            stframe.image(output_rgb, use_container_width=True)
 
             count_box.metric("People", count)
             density_box.metric("Density", f"{density} {'p/m²' if use_ppm else 'rel.'}")
