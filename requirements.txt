@@ -1,0 +1,23 @@
+# Core
+ultralytics==8.2.0
+# torch==2.1.0
+# torchvision==0.16.0
+
+# Dataset
+roboflow==1.1.35
+
+# Video & Image Processing
+opencv-python==4.9.0.80
+pillow==10.3.0
+
+# Heatmap & Math
+numpy==1.26.4
+scipy==1.13.0
+
+# Visualization
+matplotlib==3.8.4
+streamlit==1.35.0
+
+# Utilities
+tqdm==4.66.4
+pyyaml==6.0.1
